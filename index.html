@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>GitHub Dashboard</h1>
+
+        <div class="search-box">
+            <input type="text" id="username" placeholder="Enter GitHub Username">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <div class="profile-card" id="profile">
+
+            <img src="" alt="Profile Image" id="avatar">
+
+            <h2 id="name">Name</h2>
+
+            <p id="user-id">@username</p>
+
+            <p id="bio">
+                User bio will appear here...
+            </p>
+
+            <div class="stats">
+
+                <div class="box">
+                    <h3 id="followers">0</h3>
+                    <p>Followers</p>
+                </div>
+
+                <div class="box">
+                    <h3 id="following">0</h3>
+                    <p>Following</p>
+                </div>
+
+                <div class="box">
+                    <h3 id="repos">0</h3>
+                    <p>Repositories</p>
+                </div>
+
+            </div>
+
+            <div class="details">
+
+                <p><strong>Location:</strong> <span id="location">-</span></p>
+
+                <p><strong>Company:</strong> <span id="company">-</span></p>
+
+                <p><strong>Joined:</strong> <span id="joined">-</span></p>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
